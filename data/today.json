@@ -1,12 +1,12 @@
 {
- "date": "2026-11-27",
- "country": "Mexican",
+ "date": "2026-11-28",
+ "country": "Lebanese",
  "picks": [
   {
    "slot": "Breakfast",
-   "id": "greek-yogurt-bowl",
-   "note": "Taste first. Spoon yogurt into a wide bowl and swoosh with the back of the spoon.",
-   "seo": "Honeyed Yogurt, Toasted Oats: 6-Minute Greek Recipe",
+   "id": "soft-scramble",
+   "note": "Taste first. Melt half the butter over low heat; add eggs.",
+   "seo": "Soft Scramble, Chive Butter: 8-Minute French Recipe",
    "missingVideos": [
     "instagram",
     "tiktok",
@@ -19,9 +19,9 @@
   },
   {
    "slot": "Lunch",
-   "id": "salmon-rice-bowl",
-   "note": "Taste first. Stir miso with a splash of water and brush over salmon.",
-   "seo": "Miso Salmon Rice Bowl: 25-Minute Japanese Recipe",
+   "id": "white-bean-tuna",
+   "note": "Taste first. Toss beans, onion, capers with lemon and olive oil.",
+   "seo": "Tuna & White Bean Salad: 10-Minute Italian Recipe",
    "missingVideos": [
     "instagram",
     "tiktok",
@@ -34,9 +34,24 @@
   },
   {
    "slot": "Dinner",
-   "id": "lemon-pasta",
-   "note": "Taste first. Melt butter with lemon zest.",
-   "seo": "Lemon Butter Pasta: 18-Minute Italian Recipe",
+   "id": "coconut-curry",
+   "note": "Taste first. Add garlic, ginger and spices for 1 minute.",
+   "seo": "Coconut Chickpea Curry: 30-Minute Indian Recipe",
+   "missingVideos": [
+    "instagram",
+    "tiktok",
+    "snapchat",
+    "facebook",
+    "youtube",
+    "x",
+    "reddit"
+   ]
+  },
+  {
+   "slot": "Snack",
+   "id": "cucumber-tzatziki",
+   "note": "Taste first. Stir into yogurt with grated garlic, dill and lemon.",
+   "seo": "Cucumber Spears, Tzatziki: 8-Minute Greek Recipe",
    "missingVideos": [
     "instagram",
     "tiktok",
@@ -63,25 +78,10 @@
    ]
   },
   {
-   "slot": "Snack",
-   "id": "cottage-berry",
-   "note": "Taste first. Top with berries and a little honey.",
-   "seo": "Whipped Cottage Cheese, Berries: 4-Minute American Recipe",
-   "missingVideos": [
-    "instagram",
-    "tiktok",
-    "snapchat",
-    "facebook",
-    "youtube",
-    "x",
-    "reddit"
-   ]
-  },
-  {
-   "slot": "World · Mexican",
-   "id": "tacos-al-pastor",
-   "note": "Taste first. Sear in batches until edges char.",
-   "seo": "Skillet Al Pastor Tacos: 30-Minute Mexican Recipe",
+   "slot": "World · Lebanese",
+   "id": "chicken-shawarma",
+   "note": "Taste first. Roast at 450°F for 25 minutes with sliced onion.",
+   "seo": "Sheet-Pan Chicken Shawarma: 35-Minute Lebanese Recipe",
    "missingVideos": [
     "instagram",
     "tiktok",
@@ -94,5 +94,5 @@
   }
  ],
  "curatedBy": "template",
- "at": "2026-11-27T19:44:54.961Z"
+ "at": "2026-11-28T18:36:50.636Z"
 }
