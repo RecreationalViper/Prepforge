@@ -1,7 +1,7 @@
 [
  {
-  "id": "soft-scramble",
-  "date": "2026-11-28",
+  "id": "avocado-toast",
+  "date": "2026-11-29",
   "missing": [
    "instagram",
    "tiktok",
@@ -13,8 +13,8 @@
   ]
  },
  {
-  "id": "white-bean-tuna",
-  "date": "2026-11-28",
+  "id": "chicken-grain-bowl",
+  "date": "2026-11-29",
   "missing": [
    "instagram",
    "tiktok",
@@ -26,8 +26,21 @@
   ]
  },
  {
-  "id": "coconut-curry",
-  "date": "2026-11-28",
+  "id": "garlic-shrimp",
+  "date": "2026-11-29",
+  "missing": [
+   "instagram",
+   "tiktok",
+   "snapchat",
+   "facebook",
+   "youtube",
+   "x",
+   "reddit"
+  ]
+ },
+ {
+  "id": "apple-almond",
+  "date": "2026-11-29",
   "missing": [
    "instagram",
    "tiktok",
@@ -40,7 +53,7 @@
  },
  {
   "id": "cucumber-tzatziki",
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "missing": [
    "instagram",
    "tiktok",
@@ -52,21 +65,8 @@
   ]
  },
  {
-  "id": "edamame-sea-salt",
-  "date": "2026-11-28",
-  "missing": [
-   "instagram",
-   "tiktok",
-   "snapchat",
-   "facebook",
-   "youtube",
-   "x",
-   "reddit"
-  ]
- },
- {
-  "id": "chicken-shawarma",
-  "date": "2026-11-28",
+  "id": "bibimbap",
+  "date": "2026-11-29",
   "missing": [
    "instagram",
    "tiktok",
