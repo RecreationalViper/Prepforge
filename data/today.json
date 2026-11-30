@@ -1,12 +1,12 @@
 {
- "date": "2026-11-29",
- "country": "Korean",
+ "date": "2026-11-30",
+ "country": "Mexican",
  "picks": [
   {
    "slot": "Breakfast",
-   "id": "avocado-toast",
-   "note": "Taste first. Smash avocado with lime and salt.",
-   "seo": "Avocado Toast, Chili Crisp: 7-Minute American Recipe",
+   "id": "shakshuka",
+   "note": "Taste first. Add garlic, paprika and cumin for 30 seconds.",
+   "seo": "Weeknight Shakshuka: 14-Minute Tunisian Recipe",
    "missingVideos": [
     "instagram",
     "tiktok",
@@ -19,9 +19,9 @@
   },
   {
    "slot": "Lunch",
-   "id": "chicken-grain-bowl",
-   "note": "Taste first. Season thighs with paprika and salt; sear 6 minutes per side.",
-   "seo": "Charred Chicken Grain Bowl: 30-Minute Mediterranean Recipe",
+   "id": "white-bean-tuna",
+   "note": "Taste first. Toss beans, onion, capers with lemon and olive oil.",
+   "seo": "Tuna & White Bean Salad: 10-Minute Italian Recipe",
    "missingVideos": [
     "instagram",
     "tiktok",
@@ -34,9 +34,24 @@
   },
   {
    "slot": "Dinner",
-   "id": "garlic-shrimp",
-   "note": "Taste first. Sear in a hot pan 1 minute per side; remove.",
-   "seo": "Garlic Butter Shrimp: 12-Minute Spanish Recipe",
+   "id": "steak-chimichurri",
+   "note": "Taste first. Chop parsley, garlic, oregano; stir with vinegar, oil and chili flakes.",
+   "seo": "Seared Steak, Chimichurri: 25-Minute Argentine Recipe",
+   "missingVideos": [
+    "instagram",
+    "tiktok",
+    "snapchat",
+    "facebook",
+    "youtube",
+    "x",
+    "reddit"
+   ]
+  },
+  {
+   "slot": "Snack",
+   "id": "cottage-berry",
+   "note": "Taste first. Top with berries and a little honey.",
+   "seo": "Whipped Cottage Cheese, Berries: 4-Minute American Recipe",
    "missingVideos": [
     "instagram",
     "tiktok",
@@ -63,25 +78,10 @@
    ]
   },
   {
-   "slot": "Snack",
-   "id": "cucumber-tzatziki",
-   "note": "Taste first. Stir into yogurt with grated garlic, dill and lemon.",
-   "seo": "Cucumber Spears, Tzatziki: 8-Minute Greek Recipe",
-   "missingVideos": [
-    "instagram",
-    "tiktok",
-    "snapchat",
-    "facebook",
-    "youtube",
-    "x",
-    "reddit"
-   ]
-  },
-  {
-   "slot": "World · Korean",
-   "id": "bibimbap",
-   "note": "Taste first. Quickly sauté each vegetable separately with sesame oil and salt.",
-   "seo": "Weeknight Bibimbap: 30-Minute Korean Recipe",
+   "slot": "World · Mexican",
+   "id": "tacos-al-pastor",
+   "note": "Taste first. Sear in batches until edges char.",
+   "seo": "Skillet Al Pastor Tacos: 30-Minute Mexican Recipe",
    "missingVideos": [
     "instagram",
     "tiktok",
@@ -94,5 +94,5 @@
   }
  ],
  "curatedBy": "template",
- "at": "2026-11-29T18:57:32.613Z"
+ "at": "2026-11-30T23:50:35.943Z"
 }
