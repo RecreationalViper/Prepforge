@@ -1,5 +1,103 @@
 [
  {
+  "date": "2026-12-02",
+  "country": "Thai",
+  "picks": [
+   {
+    "slot": "Breakfast",
+    "id": "soft-scramble",
+    "note": "Taste first. Melt half the butter over low heat; add eggs.",
+    "seo": "Soft Scramble, Chive Butter: 8-Minute French Recipe",
+    "missingVideos": [
+     "instagram",
+     "tiktok",
+     "snapchat",
+     "facebook",
+     "youtube",
+     "x",
+     "reddit"
+    ]
+   },
+   {
+    "slot": "Lunch",
+    "id": "salmon-rice-bowl",
+    "note": "Taste first. Stir miso with a splash of water and brush over salmon.",
+    "seo": "Miso Salmon Rice Bowl: 25-Minute Japanese Recipe",
+    "missingVideos": [
+     "instagram",
+     "tiktok",
+     "snapchat",
+     "facebook",
+     "youtube",
+     "x",
+     "reddit"
+    ]
+   },
+   {
+    "slot": "Dinner",
+    "id": "tacos-al-pastor",
+    "note": "Taste first. Sear in batches until edges char.",
+    "seo": "Skillet Al Pastor Tacos: 30-Minute Mexican Recipe",
+    "missingVideos": [
+     "instagram",
+     "tiktok",
+     "snapchat",
+     "facebook",
+     "youtube",
+     "x",
+     "reddit"
+    ]
+   },
+   {
+    "slot": "Snack",
+    "id": "cucumber-tzatziki",
+    "note": "Taste first. Stir into yogurt with grated garlic, dill and lemon.",
+    "seo": "Cucumber Spears, Tzatziki: 8-Minute Greek Recipe",
+    "missingVideos": [
+     "instagram",
+     "tiktok",
+     "snapchat",
+     "facebook",
+     "youtube",
+     "x",
+     "reddit"
+    ]
+   },
+   {
+    "slot": "Snack",
+    "id": "edamame-sea-salt",
+    "note": "Taste first. Add edamame and char 4 minutes, tossing.",
+    "seo": "Blistered Edamame: 6-Minute Japanese Recipe",
+    "missingVideos": [
+     "instagram",
+     "tiktok",
+     "snapchat",
+     "facebook",
+     "youtube",
+     "x",
+     "reddit"
+    ]
+   },
+   {
+    "slot": "World · Thai",
+    "id": "pad-krapow",
+    "note": "Taste first. Fry paste briefly, add chicken and sear hard.",
+    "seo": "Pad Krapow Gai: 20-Minute Thai Recipe",
+    "missingVideos": [
+     "instagram",
+     "tiktok",
+     "snapchat",
+     "facebook",
+     "youtube",
+     "x",
+     "reddit"
+    ]
+   }
+  ],
+  "curatedBy": "template",
+  "at": "2026-12-02T08:22:48.543Z"
+ },
+ {
   "date": "2026-11-30",
   "country": "Mexican",
   "picks": [
