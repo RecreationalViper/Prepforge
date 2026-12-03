@@ -1,12 +1,12 @@
 {
- "date": "2026-12-02",
- "country": "Thai",
+ "date": "2026-12-03",
+ "country": "Korean",
  "picks": [
   {
    "slot": "Breakfast",
-   "id": "soft-scramble",
-   "note": "Taste first. Melt half the butter over low heat; add eggs.",
-   "seo": "Soft Scramble, Chive Butter: 8-Minute French Recipe",
+   "id": "avocado-toast",
+   "note": "Taste first. Smash avocado with lime and salt.",
+   "seo": "Avocado Toast, Chili Crisp: 7-Minute American Recipe",
    "missingVideos": [
     "instagram",
     "tiktok",
@@ -19,9 +19,9 @@
   },
   {
    "slot": "Lunch",
-   "id": "salmon-rice-bowl",
-   "note": "Taste first. Stir miso with a splash of water and brush over salmon.",
-   "seo": "Miso Salmon Rice Bowl: 25-Minute Japanese Recipe",
+   "id": "chicken-grain-bowl",
+   "note": "Taste first. Season thighs with paprika and salt; sear 6 minutes per side.",
+   "seo": "Charred Chicken Grain Bowl: 30-Minute Mediterranean Recipe",
    "missingVideos": [
     "instagram",
     "tiktok",
@@ -34,9 +34,24 @@
   },
   {
    "slot": "Dinner",
-   "id": "tacos-al-pastor",
-   "note": "Taste first. Sear in batches until edges char.",
-   "seo": "Skillet Al Pastor Tacos: 30-Minute Mexican Recipe",
+   "id": "pad-krapow",
+   "note": "Taste first. Fry paste briefly, add chicken and sear hard.",
+   "seo": "Pad Krapow Gai: 20-Minute Thai Recipe",
+   "missingVideos": [
+    "instagram",
+    "tiktok",
+    "snapchat",
+    "facebook",
+    "youtube",
+    "x",
+    "reddit"
+   ]
+  },
+  {
+   "slot": "Snack",
+   "id": "apple-almond",
+   "note": "Taste first. Drizzle almond butter and dust with cinnamon.",
+   "seo": "Apple, Almond Butter, Cinnamon: 3-Minute American Recipe",
    "missingVideos": [
     "instagram",
     "tiktok",
@@ -63,25 +78,10 @@
    ]
   },
   {
-   "slot": "Snack",
-   "id": "edamame-sea-salt",
-   "note": "Taste first. Add edamame and char 4 minutes, tossing.",
-   "seo": "Blistered Edamame: 6-Minute Japanese Recipe",
-   "missingVideos": [
-    "instagram",
-    "tiktok",
-    "snapchat",
-    "facebook",
-    "youtube",
-    "x",
-    "reddit"
-   ]
-  },
-  {
-   "slot": "World · Thai",
-   "id": "pad-krapow",
-   "note": "Taste first. Fry paste briefly, add chicken and sear hard.",
-   "seo": "Pad Krapow Gai: 20-Minute Thai Recipe",
+   "slot": "World · Korean",
+   "id": "bibimbap",
+   "note": "Taste first. Quickly sauté each vegetable separately with sesame oil and salt.",
+   "seo": "Weeknight Bibimbap: 30-Minute Korean Recipe",
    "missingVideos": [
     "instagram",
     "tiktok",
@@ -94,5 +94,5 @@
   }
  ],
  "curatedBy": "template",
- "at": "2026-12-02T08:22:48.543Z"
+ "at": "2026-12-03T13:02:26.437Z"
 }
