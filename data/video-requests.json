@@ -1,7 +1,7 @@
 [
  {
-  "id": "greek-yogurt-bowl",
-  "date": "2026-12-05",
+  "id": "soft-scramble",
+  "date": "2026-12-06",
   "missing": [
    "instagram",
    "tiktok",
@@ -13,8 +13,8 @@
   ]
  },
  {
-  "id": "turkey-lettuce-cups",
-  "date": "2026-12-05",
+  "id": "salmon-rice-bowl",
+  "date": "2026-12-06",
   "missing": [
    "instagram",
    "tiktok",
@@ -26,8 +26,21 @@
   ]
  },
  {
-  "id": "garlic-shrimp",
-  "date": "2026-12-05",
+  "id": "chicken-shawarma",
+  "date": "2026-12-06",
+  "missing": [
+   "instagram",
+   "tiktok",
+   "snapchat",
+   "facebook",
+   "youtube",
+   "x",
+   "reddit"
+  ]
+ },
+ {
+  "id": "cucumber-tzatziki",
+  "date": "2026-12-06",
   "missing": [
    "instagram",
    "tiktok",
@@ -40,7 +53,7 @@
  },
  {
   "id": "edamame-sea-salt",
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "missing": [
    "instagram",
    "tiktok",
@@ -52,21 +65,8 @@
   ]
  },
  {
-  "id": "cottage-berry",
-  "date": "2026-12-05",
-  "missing": [
-   "instagram",
-   "tiktok",
-   "snapchat",
-   "facebook",
-   "youtube",
-   "x",
-   "reddit"
-  ]
- },
- {
-  "id": "lemon-pasta",
-  "date": "2026-12-05",
+  "id": "coconut-curry",
+  "date": "2026-12-06",
   "missing": [
    "instagram",
    "tiktok",
