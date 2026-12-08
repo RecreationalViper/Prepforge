@@ -1,5 +1,103 @@
 [
  {
+  "date": "2026-12-08",
+  "country": "Mexican",
+  "picks": [
+   {
+    "slot": "Breakfast",
+    "id": "shakshuka",
+    "note": "Taste first. Add garlic, paprika and cumin for 30 seconds.",
+    "seo": "Weeknight Shakshuka: 14-Minute Tunisian Recipe",
+    "missingVideos": [
+     "instagram",
+     "tiktok",
+     "snapchat",
+     "facebook",
+     "youtube",
+     "x",
+     "reddit"
+    ]
+   },
+   {
+    "slot": "Lunch",
+    "id": "white-bean-tuna",
+    "note": "Taste first. Toss beans, onion, capers with lemon and olive oil.",
+    "seo": "Tuna & White Bean Salad: 10-Minute Italian Recipe",
+    "missingVideos": [
+     "instagram",
+     "tiktok",
+     "snapchat",
+     "facebook",
+     "youtube",
+     "x",
+     "reddit"
+    ]
+   },
+   {
+    "slot": "Dinner",
+    "id": "steak-chimichurri",
+    "note": "Taste first. Chop parsley, garlic, oregano; stir with vinegar, oil and chili flakes.",
+    "seo": "Seared Steak, Chimichurri: 25-Minute Argentine Recipe",
+    "missingVideos": [
+     "instagram",
+     "tiktok",
+     "snapchat",
+     "facebook",
+     "youtube",
+     "x",
+     "reddit"
+    ]
+   },
+   {
+    "slot": "Snack",
+    "id": "cottage-berry",
+    "note": "Taste first. Top with berries and a little honey.",
+    "seo": "Whipped Cottage Cheese, Berries: 4-Minute American Recipe",
+    "missingVideos": [
+     "instagram",
+     "tiktok",
+     "snapchat",
+     "facebook",
+     "youtube",
+     "x",
+     "reddit"
+    ]
+   },
+   {
+    "slot": "Snack",
+    "id": "apple-almond",
+    "note": "Taste first. Drizzle almond butter and dust with cinnamon.",
+    "seo": "Apple, Almond Butter, Cinnamon: 3-Minute American Recipe",
+    "missingVideos": [
+     "instagram",
+     "tiktok",
+     "snapchat",
+     "facebook",
+     "youtube",
+     "x",
+     "reddit"
+    ]
+   },
+   {
+    "slot": "World · Mexican",
+    "id": "tacos-al-pastor",
+    "note": "Taste first. Sear in batches until edges char.",
+    "seo": "Skillet Al Pastor Tacos: 30-Minute Mexican Recipe",
+    "missingVideos": [
+     "instagram",
+     "tiktok",
+     "snapchat",
+     "facebook",
+     "youtube",
+     "x",
+     "reddit"
+    ]
+   }
+  ],
+  "curatedBy": "template",
+  "at": "2026-12-08T22:10:09.594Z"
+ },
+ {
   "date": "2026-12-07",
   "country": "Korean",
   "picks": [
