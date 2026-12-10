@@ -1,12 +1,12 @@
 {
- "date": "2026-12-08",
- "country": "Mexican",
+ "date": "2026-12-09",
+ "country": "Lebanese",
  "picks": [
   {
    "slot": "Breakfast",
-   "id": "shakshuka",
-   "note": "Taste first. Add garlic, paprika and cumin for 30 seconds.",
-   "seo": "Weeknight Shakshuka: 14-Minute Tunisian Recipe",
+   "id": "greek-yogurt-bowl",
+   "note": "Taste first. Spoon yogurt into a wide bowl and swoosh with the back of the spoon.",
+   "seo": "Honeyed Yogurt, Toasted Oats: 6-Minute Greek Recipe",
    "missingVideos": [
     "instagram",
     "tiktok",
@@ -19,9 +19,9 @@
   },
   {
    "slot": "Lunch",
-   "id": "white-bean-tuna",
-   "note": "Taste first. Toss beans, onion, capers with lemon and olive oil.",
-   "seo": "Tuna & White Bean Salad: 10-Minute Italian Recipe",
+   "id": "turkey-lettuce-cups",
+   "note": "Taste first. Add ginger and garlic for 1 minute.",
+   "seo": "Ginger Turkey Lettuce Cups: 18-Minute Thai Recipe",
    "missingVideos": [
     "instagram",
     "tiktok",
@@ -34,9 +34,24 @@
   },
   {
    "slot": "Dinner",
-   "id": "steak-chimichurri",
-   "note": "Taste first. Chop parsley, garlic, oregano; stir with vinegar, oil and chili flakes.",
-   "seo": "Seared Steak, Chimichurri: 25-Minute Argentine Recipe",
+   "id": "bibimbap",
+   "note": "Taste first. Quickly sauté each vegetable separately with sesame oil and salt.",
+   "seo": "Weeknight Bibimbap: 30-Minute Korean Recipe",
+   "missingVideos": [
+    "instagram",
+    "tiktok",
+    "snapchat",
+    "facebook",
+    "youtube",
+    "x",
+    "reddit"
+   ]
+  },
+  {
+   "slot": "Snack",
+   "id": "edamame-sea-salt",
+   "note": "Taste first. Add edamame and char 4 minutes, tossing.",
+   "seo": "Blistered Edamame: 6-Minute Japanese Recipe",
    "missingVideos": [
     "instagram",
     "tiktok",
@@ -63,25 +78,10 @@
    ]
   },
   {
-   "slot": "Snack",
-   "id": "apple-almond",
-   "note": "Taste first. Drizzle almond butter and dust with cinnamon.",
-   "seo": "Apple, Almond Butter, Cinnamon: 3-Minute American Recipe",
-   "missingVideos": [
-    "instagram",
-    "tiktok",
-    "snapchat",
-    "facebook",
-    "youtube",
-    "x",
-    "reddit"
-   ]
-  },
-  {
-   "slot": "World · Mexican",
-   "id": "tacos-al-pastor",
-   "note": "Taste first. Sear in batches until edges char.",
-   "seo": "Skillet Al Pastor Tacos: 30-Minute Mexican Recipe",
+   "slot": "World · Lebanese",
+   "id": "chicken-shawarma",
+   "note": "Taste first. Roast at 450°F for 25 minutes with sliced onion.",
+   "seo": "Sheet-Pan Chicken Shawarma: 35-Minute Lebanese Recipe",
    "missingVideos": [
     "instagram",
     "tiktok",
@@ -94,5 +94,5 @@
   }
  ],
  "curatedBy": "template",
- "at": "2026-12-08T22:10:09.594Z"
+ "at": "2026-12-10T01:12:35.679Z"
 }

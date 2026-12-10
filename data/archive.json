@@ -1,5 +1,103 @@
 [
  {
+  "date": "2026-12-09",
+  "country": "Lebanese",
+  "picks": [
+   {
+    "slot": "Breakfast",
+    "id": "greek-yogurt-bowl",
+    "note": "Taste first. Spoon yogurt into a wide bowl and swoosh with the back of the spoon.",
+    "seo": "Honeyed Yogurt, Toasted Oats: 6-Minute Greek Recipe",
+    "missingVideos": [
+     "instagram",
+     "tiktok",
+     "snapchat",
+     "facebook",
+     "youtube",
+     "x",
+     "reddit"
+    ]
+   },
+   {
+    "slot": "Lunch",
+    "id": "turkey-lettuce-cups",
+    "note": "Taste first. Add ginger and garlic for 1 minute.",
+    "seo": "Ginger Turkey Lettuce Cups: 18-Minute Thai Recipe",
+    "missingVideos": [
+     "instagram",
+     "tiktok",
+     "snapchat",
+     "facebook",
+     "youtube",
+     "x",
+     "reddit"
+    ]
+   },
+   {
+    "slot": "Dinner",
+    "id": "bibimbap",
+    "note": "Taste first. Quickly sauté each vegetable separately with sesame oil and salt.",
+    "seo": "Weeknight Bibimbap: 30-Minute Korean Recipe",
+    "missingVideos": [
+     "instagram",
+     "tiktok",
+     "snapchat",
+     "facebook",
+     "youtube",
+     "x",
+     "reddit"
+    ]
+   },
+   {
+    "slot": "Snack",
+    "id": "edamame-sea-salt",
+    "note": "Taste first. Add edamame and char 4 minutes, tossing.",
+    "seo": "Blistered Edamame: 6-Minute Japanese Recipe",
+    "missingVideos": [
+     "instagram",
+     "tiktok",
+     "snapchat",
+     "facebook",
+     "youtube",
+     "x",
+     "reddit"
+    ]
+   },
+   {
+    "slot": "Snack",
+    "id": "cottage-berry",
+    "note": "Taste first. Top with berries and a little honey.",
+    "seo": "Whipped Cottage Cheese, Berries: 4-Minute American Recipe",
+    "missingVideos": [
+     "instagram",
+     "tiktok",
+     "snapchat",
+     "facebook",
+     "youtube",
+     "x",
+     "reddit"
+    ]
+   },
+   {
+    "slot": "World · Lebanese",
+    "id": "chicken-shawarma",
+    "note": "Taste first. Roast at 450°F for 25 minutes with sliced onion.",
+    "seo": "Sheet-Pan Chicken Shawarma: 35-Minute Lebanese Recipe",
+    "missingVideos": [
+     "instagram",
+     "tiktok",
+     "snapchat",
+     "facebook",
+     "youtube",
+     "x",
+     "reddit"
+    ]
+   }
+  ],
+  "curatedBy": "template",
+  "at": "2026-12-10T01:12:35.679Z"
+ },
+ {
   "date": "2026-12-08",
   "country": "Mexican",
   "picks": [
