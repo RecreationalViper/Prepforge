@@ -1,12 +1,12 @@
 {
- "date": "2026-12-09",
- "country": "Lebanese",
+ "date": "2026-12-10",
+ "country": "Thai",
  "picks": [
   {
    "slot": "Breakfast",
-   "id": "greek-yogurt-bowl",
-   "note": "Taste first. Spoon yogurt into a wide bowl and swoosh with the back of the spoon.",
-   "seo": "Honeyed Yogurt, Toasted Oats: 6-Minute Greek Recipe",
+   "id": "soft-scramble",
+   "note": "Taste first. Melt half the butter over low heat; add eggs.",
+   "seo": "Soft Scramble, Chive Butter: 8-Minute French Recipe",
    "missingVideos": [
     "instagram",
     "tiktok",
@@ -19,9 +19,9 @@
   },
   {
    "slot": "Lunch",
-   "id": "turkey-lettuce-cups",
-   "note": "Taste first. Add ginger and garlic for 1 minute.",
-   "seo": "Ginger Turkey Lettuce Cups: 18-Minute Thai Recipe",
+   "id": "salmon-rice-bowl",
+   "note": "Taste first. Stir miso with a splash of water and brush over salmon.",
+   "seo": "Miso Salmon Rice Bowl: 25-Minute Japanese Recipe",
    "missingVideos": [
     "instagram",
     "tiktok",
@@ -34,9 +34,24 @@
   },
   {
    "slot": "Dinner",
-   "id": "bibimbap",
-   "note": "Taste first. Quickly sauté each vegetable separately with sesame oil and salt.",
-   "seo": "Weeknight Bibimbap: 30-Minute Korean Recipe",
+   "id": "tacos-al-pastor",
+   "note": "Taste first. Sear in batches until edges char.",
+   "seo": "Skillet Al Pastor Tacos: 30-Minute Mexican Recipe",
+   "missingVideos": [
+    "instagram",
+    "tiktok",
+    "snapchat",
+    "facebook",
+    "youtube",
+    "x",
+    "reddit"
+   ]
+  },
+  {
+   "slot": "Snack",
+   "id": "cucumber-tzatziki",
+   "note": "Taste first. Stir into yogurt with grated garlic, dill and lemon.",
+   "seo": "Cucumber Spears, Tzatziki: 8-Minute Greek Recipe",
    "missingVideos": [
     "instagram",
     "tiktok",
@@ -63,25 +78,10 @@
    ]
   },
   {
-   "slot": "Snack",
-   "id": "cottage-berry",
-   "note": "Taste first. Top with berries and a little honey.",
-   "seo": "Whipped Cottage Cheese, Berries: 4-Minute American Recipe",
-   "missingVideos": [
-    "instagram",
-    "tiktok",
-    "snapchat",
-    "facebook",
-    "youtube",
-    "x",
-    "reddit"
-   ]
-  },
-  {
-   "slot": "World · Lebanese",
-   "id": "chicken-shawarma",
-   "note": "Taste first. Roast at 450°F for 25 minutes with sliced onion.",
-   "seo": "Sheet-Pan Chicken Shawarma: 35-Minute Lebanese Recipe",
+   "slot": "World · Thai",
+   "id": "pad-krapow",
+   "note": "Taste first. Fry paste briefly, add chicken and sear hard.",
+   "seo": "Pad Krapow Gai: 20-Minute Thai Recipe",
    "missingVideos": [
     "instagram",
     "tiktok",
@@ -94,5 +94,5 @@
   }
  ],
  "curatedBy": "template",
- "at": "2026-12-10T01:12:35.679Z"
+ "at": "2026-12-11T04:00:40.843Z"
 }
